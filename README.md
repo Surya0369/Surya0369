@@ -5,8 +5,7 @@
 
 
 
-- 🔭 I’m currently working on [js-learning](https://github.com/Surya0369/JSHINDI)
-
+- 🔭 I’m currently working on habitTrackerApp
 - 🌱 I’m currently learning **swift language**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Surya0369/](https://github.com/Surya0369)
